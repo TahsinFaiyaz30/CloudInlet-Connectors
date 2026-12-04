@@ -4,7 +4,7 @@ The signed catalog lists each official connector independently. Select a connect
 
 | Connector | Version | Platform | Connector SDK | Package | Release notes |
 | --- | --- | --- | --- | --- | --- |
-| [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.5 | Windows x64 | ≥ 1.2.0, < 2.0.0 | [b2-1.0.5.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.5/b2-1.0.5.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.5) |
+| [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.6 | Windows x64 | ≥ 1.3.0, < 2.0.0 | [b2-1.0.6.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.6/b2-1.0.6.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.6) |
 | [OneDrive](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-OneDrive) | 1.0.4 | Windows x64 | ≥ 1.3.0, < 2.0.0 | [onedrive-1.0.4.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-OneDrive/releases/download/v1.0.4/onedrive-1.0.4.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-OneDrive/releases/tag/v1.0.4) |
 
 ## Install and update
