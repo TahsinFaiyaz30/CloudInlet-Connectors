@@ -4,19 +4,19 @@ The signed catalog lists each official connector independently. Select a connect
 
 | Connector | Version | Platform | Connector SDK | Package | Release notes |
 | --- | --- | --- | --- | --- | --- |
-| [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.14 | Windows x64 | ≥ 1.7.0, < 2.0.0 | [b2-1.0.14.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.14/b2-1.0.14.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.14) |
+| [Backblaze B2](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2) | 1.0.15 | Windows x64 | ≥ 1.8.0, < 2.0.0 | [b2-1.0.15.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/download/v1.0.15/b2-1.0.15.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-B2/releases/tag/v1.0.15) |
 | [OneDrive](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-OneDrive) | 1.0.6 | Windows x64 | ≥ 1.7.0, < 2.0.0 | [onedrive-1.0.6.cipack](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-OneDrive/releases/download/v1.0.6/onedrive-1.0.6.cipack) | [Release notes](https://github.com/TahsinFaiyaz30/CloudInlet-Connector-OneDrive/releases/tag/v1.0.6) |
 
 ## Install and update
 
-Open **Cloud services** (**Connectors** in 1.2.5), select the provider, review the publisher and download, and choose **Install**. Open **Settings → Updates and about** to update an installed connector. [Connector guide](https://github.com/TahsinFaiyaz30/CloudInlet/blob/a8d7b018639b2af404565206bf96f7699536eca5/docs/CONNECTORS.md)
+Open **Cloud services** (**Connectors** in 1.2.5), select the provider, review the publisher and download, and choose **Install**. Open **Settings → Updates and about** to update an installed connector. [Connector guide](https://github.com/TahsinFaiyaz30/CloudInlet/blob/8726fa7b1111ea853909122ec35947e20b15019d/docs/CONNECTORS.md)
 
-CloudInlet verifies the signed catalog and package. The official publisher fingerprint is `D3E879A5EA4B3F3316472C9A9CFAC000DFDE296E7980D71AB0AD4C358741388A`. [Central directory](https://github.com/TahsinFaiyaz30/CloudInlet-Connectors) · [Signed catalog](https://raw.githubusercontent.com/TahsinFaiyaz30/CloudInlet-Connectors/main/catalog.json) · [Connector development guide](https://github.com/TahsinFaiyaz30/CloudInlet/blob/a8d7b018639b2af404565206bf96f7699536eca5/docs/CONNECTORS.md)
+CloudInlet verifies the signed catalog and package. The official publisher fingerprint is `D3E879A5EA4B3F3316472C9A9CFAC000DFDE296E7980D71AB0AD4C358741388A`. [Central directory](https://github.com/TahsinFaiyaz30/CloudInlet-Connectors) · [Signed catalog](https://raw.githubusercontent.com/TahsinFaiyaz30/CloudInlet-Connectors/main/catalog.json) · [Connector development guide](https://github.com/TahsinFaiyaz30/CloudInlet/blob/8726fa7b1111ea853909122ec35947e20b15019d/docs/CONNECTORS.md)
 
 ## Maintainers
 
 Register providers in `providers.json`. Map an approved Microsoft Store download to its exact connector SHA-256 in `store-packages.json`. The protected workflow signs location changes in the catalog. Compatible connectors and download locations can change independently of CloudInlet.
 
-Dispatch **Publish a signed connector** with one provider and its reviewed source commit. The protected central workflow signs the package, verifies its public download and updates this directory from the complete signed catalog. [Release procedure](https://github.com/TahsinFaiyaz30/CloudInlet/blob/a8d7b018639b2af404565206bf96f7699536eca5/docs/CONNECTOR_RELEASES.md) · [Host package measurements](https://github.com/TahsinFaiyaz30/CloudInlet/blob/a8d7b018639b2af404565206bf96f7699536eca5/docs/CONNECTOR_VERIFICATION.md)
+Dispatch **Publish a signed connector** with one provider and its reviewed source commit. The protected central workflow signs the package, verifies its public download and updates this directory from the complete signed catalog. [Release procedure](https://github.com/TahsinFaiyaz30/CloudInlet/blob/8726fa7b1111ea853909122ec35947e20b15019d/docs/CONNECTOR_RELEASES.md) · [Host package measurements](https://github.com/TahsinFaiyaz30/CloudInlet/blob/8726fa7b1111ea853909122ec35947e20b15019d/docs/CONNECTOR_VERIFICATION.md)
 
 <!-- Generated from the verified official catalog by CloudInlet.ConnectorTool release-readme. -->
